@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 # NetCrash V1.0
 
 **Fast threaded TCP port scanner. Terminal only. English only.**
